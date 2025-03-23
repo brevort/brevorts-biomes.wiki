@@ -20,7 +20,6 @@ There are over 80 overworld biomes in the Brevort's Biomes pack. They are sorted
 
 # Land Biomes
 ## Desert Biomes
-
 | Biome | Description | Image |
 |----------|----------|----------|
 | Badlands | Similar to vanilla Badlands. They also periodically generate in areas of high erosion, causing chaotic hoodoos to form. | |
@@ -28,6 +27,7 @@ There are over 80 overworld biomes in the Brevort's Biomes pack. They are sorted
 | Oasis | Very rare, lush areas surrounding rivers in deserts. | |
 
 ## Forest Biomes
+| Biome | Description | Image |
 |----------|----------|----------|
 | Autumnal Forest | An oak forest as seen in autumn, with orange leaves. Fallen oaks are common, and the sky is very blue here. | |
 | Continental Forest | A cold, predominantly oak forest featuring large trees, which can only generate far from oceans. | |
