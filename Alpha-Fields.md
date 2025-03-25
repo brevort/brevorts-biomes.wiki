@@ -12,7 +12,7 @@
 | Rarity | Rare |
 | Explorer Map | Dungeon chests in non-frozen biomes (2%) (Rare) |
 | Blocks | Grass Block, Oak Log, Oak Leaves |
-| Structures | Stronghold |
+| Structures | |
 
 # Description
 Alpha Fields are a rare biome. They are found atop plateaus and are found in cool and cold climates. They generate in areas of low weirdness.
