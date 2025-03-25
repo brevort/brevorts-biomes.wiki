@@ -39,7 +39,7 @@ There are over 80 overworld biomes in the Brevort's Biomes pack. They are sorted
 ## Frozen Biomes
 | Biome | Description | Image |
 |----------|----------|----------|
-| Alpha Fields (Winter) | A frozen variant of the Alpha Fields, taking inspiration from Alpha Minecraft's Winter Mode | |
+| [Alpha Fields (Winter)](https://github.com/brevort/brevorts-biomes/wiki/Alpha-Fields-(Winter)) | A frozen variant of the Alpha Fields, taking inspiration from Alpha Minecraft's Winter Mode | |
 | Frozen Forest | A snow-covered, dense Boreal Forest with large spruce trees. Foreign foliage in this forest takes on a deep Christmassy crimson hue. | |
 | Frozen Tundra | A snowy, treeless plain with red grass under the snow. | |
 | Glacier | An ice-covered slope, generally found near frozen rivers and oceans. | |
@@ -49,7 +49,7 @@ There are over 80 overworld biomes in the Brevort's Biomes pack. They are sorted
 ## Grassland Biomes
 | Biome | Description | Image |
 |----------|----------|----------|
-| Alpha Fields | A highland biome with bright lime grass and trees inspired from the terrain of Alpha Minecraft. | |
+| [Alpha Fields](https://github.com/brevort/brevorts-biomes/wiki/Alpha-Fields) | A highland biome with bright lime grass and trees inspired from the terrain of Alpha Minecraft. | |
 | Cold Tundra | A rare biome with orangish-brown grass and snow in high elevation areas. | |
 | Cool Tundra | A cool, grassy biome with yellowish grass. Snow exists in very high-elevation areas. | |
 | Lavender Fields | A biome covered in alliums with purple foliage and grass, which when broken yields purple dye. | |
