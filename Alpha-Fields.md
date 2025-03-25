@@ -14,5 +14,8 @@
 | Blocks | Grass Block, Oak Log, Oak Leaves |
 | Structures | Stronghold |
 
+# Description
+Alpha Fields are a rare biome. They are found atop plateaus and are found in cool and cold climates. They generate in areas of low weirdness.
+
 # Trivia
 Alpha Fields were originally called Alpha Forests. The name was briefly changed to Legacy Field then changed to Alpha Fields.
