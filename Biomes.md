@@ -22,24 +22,24 @@ There are over 80 overworld biomes in the Brevort's Biomes pack. They are sorted
 ## Desert Biomes
 | Biome | Description | Image |
 |----------|----------|----------|
-| Badlands | Similar to vanilla Badlands. They also periodically generate in areas of high erosion, causing chaotic hoodoos to form. | |
-| Desert | Similar to vanilla Deserts. | |
-| Oasis | Very rare, lush areas surrounding rivers in deserts. | |
+| Badlands | Similar to vanilla Badlands. They also periodically generate in areas of high erosion, causing chaotic hoodoos to form. |![2025-03-24_17 48 52](https://github.com/user-attachments/assets/c29f1291-1884-41f4-889d-05c326587040)|
+| Desert | Similar to vanilla Deserts. |![2025-03-24_18 14 52](https://github.com/user-attachments/assets/ab67c3ca-dff6-4da0-af40-4f309d4b3f6f)|
+| Oasis | Very rare, lush areas surrounding rivers in deserts. |![2025-03-24_19 40 43](https://github.com/user-attachments/assets/85155fde-4f94-4871-95ba-8e1b96fac62b)|
 
 ## Forest Biomes
 | Biome | Description | Image |
 |----------|----------|----------|
-| Autumnal Forest | An oak forest as seen in autumn, with orange leaves. Fallen oaks are common, and the sky is very blue here. | |
-| Continental Forest | A cold, predominantly oak forest featuring large trees, which can only generate far from oceans. | |
-| Dry Forest | A savanna-like forest that generates in warm areas with moderate humidity. Oaks, birches, jungle, and acacia trees all generate here, making this one of the most diverse biomes. | |
-| Maple Ridge | A very uncommon variant of the Autumnal Forest featuring Oak trees with Acacia wood. Fallen acacias are common, and like the Autumnal Forest, the sky is very blue. | |
-| Shield | A rocky landscape made of granite with tall Pine trees, and emerald ore in high quantity. | |
+| Autumnal Forest | An oak forest as seen in autumn, with orange leaves. Fallen oaks are common, and the sky is very blue here. |![2025-03-24_17 45 38](https://github.com/user-attachments/assets/91f0ed77-c410-48d8-b5bd-0ff6ae6f52a1)|
+| Continental Forest | A colder, predominantly oak forest featuring large trees, which can only generate far from oceans. |![2025-03-24_18 01 55](https://github.com/user-attachments/assets/c8799d44-c444-427b-bb94-78226355c441)|
+| Dry Forest | A savanna-like forest that generates in warm areas with moderate humidity. Oaks, birches, jungle, and acacia trees all generate here, making this one of the most diverse biomes. |![2025-03-24_18 20 16](https://github.com/user-attachments/assets/542399df-3150-4ab0-a6ea-301232e2e4fe)|
+| Maple Ridge | A very uncommon variant of the Autumnal Forest featuring Oak trees with Acacia wood. Fallen acacias are common, and like the Autumnal Forest, the sky is very blue. |![2025-03-24_19 33 56](https://github.com/user-attachments/assets/44c22471-a60c-4979-8132-30365964dc09)|
+| Shield | A rocky landscape made of granite with tall Pine trees, and emerald ore in high quantity. |![2025-03-24_20 07 01](https://github.com/user-attachments/assets/018e4bfc-0de8-4f13-ae68-8ae0b78b61c1)|
 | Temperate Forest | A predominantly oak forest featuring small trees. | |
 
 ## Frozen Biomes
 | Biome | Description | Image |
 |----------|----------|----------|
-| [Alpha Fields (Winter)](https://github.com/brevort/brevorts-biomes/wiki/Alpha-Fields-(Winter)) | A frozen variant of the Alpha Fields, taking inspiration from Alpha Minecraft's Winter Mode | |
+| [Alpha Fields (Winter)](https://github.com/brevort/brevorts-biomes/wiki/Alpha-Fields-(Winter)) | A frozen variant of the Alpha Fields, taking inspiration from Alpha Minecraft's Winter Mode |![2025-03-24_17 31 07](https://github.com/user-attachments/assets/bd06e838-b6ab-4a34-a666-28f92bb06543)|
 | Frozen Forest | A snow-covered, dense Boreal Forest with large spruce trees. Foreign foliage in this forest takes on a deep Christmassy crimson hue. | |
 | Frozen Tundra | A snowy, treeless plain with red grass under the snow. | |
 | Glacier | An ice-covered slope, generally found near frozen rivers and oceans. | |
@@ -73,6 +73,23 @@ Lush biomes are categorized by biomes with high humidity values, meaning in vani
 | Tropical Rainforest | A rare, dense jungle filled with large jungle trees, oaks, and bamboo. |![2025-03-24_20 23 47](https://github.com/user-attachments/assets/14efb599-6b3f-4c86-b7b9-0ce1117a5314)|
 | Wooded Badlands | A badlands which generates identically to Badlands at low altitudes, above a certain height have small dark oak trees and patches of coarse dirt. |![2025-03-24_20 30 05](https://github.com/user-attachments/assets/ddff72c3-5717-4d26-a0b5-9048c848bb03)|
 
+
+## Marine Biomes
+Finding all of the Marine biomes grants the "Deep Sea Diver" advancement and rewards the player 110 experience points.
+| Biome | Description | Image |
+|----------|----------|----------|
+| Cold Ocean | Functionally identical to vanilla Cold Oceans. | |
+| Deep Cold Ocean | Functionally identical to vanilla Deep Cold Oceans. | |
+| Deep Frozen Ocean | Functionally identical to vanilla Deep Frozen Oceans. | |
+| Deep Lukewarm Ocean | Functionally identical to vanilla Deep Lukewarm Oceans. | |
+| Deep Ocean | Functionally identical to vanilla Deep Oceans. | |
+| Dunes | A sandy biome with sparse dry vegetation. | |
+| Frozen Ocean | Functionally identical to vanilla Frozen Oceans. | |
+| Lukewarm Ocean | Functionally identical to vanilla Lukewarm Oceans. | |
+| Mushroom Fields | Functionally identical to vanilla Mushroom Fields. | |
+| Ocean | Functionally identical to vanilla Oceans. | |
+| Warm Ocean | Functionally identical to vanilla Warm Oceans. | |
+
 ## Mountain Biomes
 Finding all mountain biomes grants the "Mountain Climber" advancement and rewards the player 130 experience points.
 | Biome | Description | Image |
@@ -91,3 +108,24 @@ Finding all mountain biomes grants the "Mountain Climber" advancement and reward
 | Stony Peaks | Very similar to the vanilla Stony Peaks, generates in areas with warm temperatures and low erosion. |![2025-03-24_20 17 11](https://github.com/user-attachments/assets/4287ee96-4b7c-4bf3-a406-a8e556a57652)|
 | Volcano | A snow-less mountain peak biome which generates in areas of low humidity. They also frequently generate in the middle of oceans. They are comprised mainly of smooth basalt, strips of andesite, and frequent lava pools, including buried lava springs. |![2025-03-24_20 25 07](https://github.com/user-attachments/assets/6692ac37-1b01-4b15-9b63-373966a746b2)|
 
+## Shattered Biomes
+Finding all shattered biomes grants the "Breezy" advancement and rewards the player 80 experience points. Shattered biomes generate in high erosion, and often positive weirdness, and often have very chaotic terrain.
+| Biome | Description | Image |
+|----------|----------|----------|
+| Cloud Forest | A dense jungle, with tall dark oak trees, tall jungle trees. | |
+| Flower Field | A sparse forest with jagged terrain, covered in flowers. | |
+| Frosted Dense Forest | An extremely rare variant of the Dense Forest biome, featuring leafless trees and orange leaves. | |
+| Frosted Forest | A colder version of the Autumnal Forest, featuring leafless oak trees. Snow falls in higher elevation areas. | |
+| Nuclear Wasteland | A very rare variant of the Windswept Savanna, featuring bright green water. Cave spiders can spawn in dark areas. | |
+| Rolling Hills | A hill biome. Occasional spruce trees and taiga villages generate here. | |
+| Windswept Birch Forest | A shattered version of the Birch Forest, featuring very tall birch trees with oak leaves and more wildflowers. The grass is slightly greener than normal Birch Forests. | |
+| Windswept Savanna | A shattered version of the savanna, featuring coarse dirt, grass, and stone. The grass is a lush green color, instead of the usual savanna color. | |
+
+## Wetland Biomes
+Finding all wetland biomes grants the "Swamp Creature" advancement and rewards the player 40 experience points.
+| Biome | Description | Image |
+|----------|----------|----------|
+| Marsh | A flat, sometimes flooded biome with patches of moss and mud close to sea level. Pine trees generate periodically, and spruce villages can be found here. | |
+| Peat Swamp | A rare, mud-covered variant of the Swamp, with Mangrove trees and very frequent firefly bushes. | |
+| Swamp | A lush rework of the vanilla Swamp. Plains villages can generate here. | |
+| Tidal Flats | A high-humidity mud-covered coastal biome. The water is a murky brown. | |
