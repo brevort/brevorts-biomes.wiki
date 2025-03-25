@@ -77,7 +77,7 @@ Lush biomes are categorized by biomes with high humidity values, meaning in vani
 Finding all mountain biomes grants the "Mountain Climber" advancement and rewards the player 130 experience points.
 | Biome | Description | Image |
 |----------|----------|----------|
-| Alpine Meadow | A very flowery highland grassland covered in wildflowers and other flowers. Pillager outposts generate commonly here. Snow falls in at high altitudes. |![2025-03-24_17 32 16](https://github.com/user-attachments/assets/5ea86eb2-8cde-40e1-aa19-b6b45899e665)|
+| [Alpine Meadows](https://github.com/brevort/brevorts-biomes/wiki/Alpine-Meadows) | A very flowery highland grassland covered in wildflowers and other flowers. Pillager outposts generate commonly here. Snow falls in at high altitudes. |![2025-03-24_17 32 16](https://github.com/user-attachments/assets/5ea86eb2-8cde-40e1-aa19-b6b45899e665)|
 | Conifer Grove | A predominantly pine forest that generates in high elevation areas as well as on mountainsides. |![2025-03-24_17 59 59](https://github.com/user-attachments/assets/91a7d139-a9ef-4503-b461-16a270306f8a)|
 | Ferrous Peaks | A stony mountain peak which periodically generates strips of iron ore. The biome almost always generates surrounded by Seasonal Forests. |![2025-03-24_18 27 05](https://github.com/user-attachments/assets/d97075e1-3613-4984-b156-b53ced55729e)|
 | Foothills | This biome generates at the base of tall mountains as well as in hilly areas near mountains. It is one of the most common biomes to generate.  |![2025-03-24_18 32 26](https://github.com/user-attachments/assets/7e77283b-200a-4ec3-9005-6c4681cb2c17)|
