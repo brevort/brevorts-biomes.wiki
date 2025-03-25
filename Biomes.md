@@ -3,20 +3,20 @@ There are over 80 overworld biomes in the Brevort's Biomes pack. They are sorted
 # Cave Biomes
 | Biome | Description | Image |
 |----------|----------|----------|
-| Andesite Caves | A cave biome with abundant, large andesite formations above layer y=0. Below this depth, cave generation returns to normal.| |
-| Coal Deposits | A cave biome distinguished by fossils and large coal ore and coal block deposits. |  |
-| Crystal Caves | Caves featuring periodic calcite and amethyst pockets, and amethyst buds commonly found on the floors, ceilings, and occasionally walls. | |
+| Andesite Caves | A cave biome with abundant, large andesite formations above layer y=0. Below this depth, cave generation returns to normal.|![2025-03-24_17 38 40](https://github.com/user-attachments/assets/388cdc7f-be33-49bd-b8e1-17018586609e)|
+| Coal Deposits | A cave biome distinguished by fossils and large coal ore and coal block deposits. |![2025-03-24_17 54 58](https://github.com/user-attachments/assets/eaee52c4-c151-44e3-b167-16ed53c475a0)|
+| Crystal Caves | Caves featuring periodic calcite and amethyst pockets, and amethyst buds commonly found on the floors, ceilings, and occasionally walls. |![2025-03-24_18 11 30](https://github.com/user-attachments/assets/5ad90f4f-1081-41f3-92be-3db6eef780de)|
 | Deep Dark | Functionally similar to the vanilla Deep Dark; though it is generally found much deeper, as the world generation extends down to y=-192. |  |
-| Diorite Caves | These caves are notable for extensive diorite formations, which appear frequently above layer y=0. Below the deepslate layer, cave generation returns to normal. | |
+| Diorite Caves | These caves are notable for extensive diorite formations, which appear frequently above layer y=0. Below the deepslate layer, cave generation returns to normal. |![2025-03-24_18 17 46](https://github.com/user-attachments/assets/a94ca593-ce8e-4202-90fd-23f199f4bc96)|
 | Dripstone Caves | Very similar to vanilla Dripstone Caves. | |
-| Fungal Caverns | A cave biome dominated by mushrooms, mycelium, and occasionally large mushrooms. | |
+| Fungal Caverns | A cave biome dominated by mushrooms, mycelium, and occasionally large mushrooms. |![2025-03-24_18 40 08](https://github.com/user-attachments/assets/26195dae-3e7f-47e1-aec7-5a460e0b20dd)|
 | Glowworm Caves | A luminous cave characterized by abundant glow lichen and cave vines, most of which bear glow berries. Firefly particles are present as well, and the light levels are generally high enough to prevent hostile mob spawning. | |
-| Granite Caves | These caves contain large granite deposits above y=0. Below the deepslate layer, cave generation follows standard formations. | |
-| Hot Springs | A biome featuring basalt pools with magma pockets frequently beneath them. These formations occasionally generate at the surface. | |
-| Ice Caves | A frozen cave comprised of snowy and icy floors and ice and packed ice ceilings, as well as and patches of powder snow. Ice stalagmites also generate sporadically. | |
+| Granite Caves | These caves contain large granite deposits above y=0. Below the deepslate layer, cave generation follows standard formations. |![2025-03-24_18 16 25](https://github.com/user-attachments/assets/b22a7045-827d-4aee-9485-5c405c68387c)|
+| Hot Springs | A biome featuring basalt pools with magma pockets frequently beneath them. These formations occasionally generate at the surface. |![2025-03-24_19 03 40](https://github.com/user-attachments/assets/0a06bfff-23d9-4f13-9875-ee496a72c4b1)|
+| Ice Caves | A frozen cave comprised of snowy and icy floors and ice and packed ice ceilings, as well as and patches of powder snow. Ice stalagmites also generate sporadically. |![2025-03-24_19 16 20](https://github.com/user-attachments/assets/0b547af6-fc1f-46ba-b7ff-c102b5f46eef)|
 | Lush Caves | Similar to vanilla Lush Caves, with slightly reduced vegetation due to a technical issue. | |
 | Magmatic Caves | Deep caves, typically found below y=-128, characterized by lava, magma, and blackstone blobs. | |
-| Oceanic Abyss | A deep-sea cave located under the ocean floor, far from inland regions. They feature frequent magma pockets on the floor and occasional sculk growths. | |
+| Oceanic Abyss | A deep-sea cave located under the ocean floor, far from inland regions. They feature frequent magma pockets on the floor and occasional sculk growths. |![2025-03-24_19 42 41](https://github.com/user-attachments/assets/b4ee97d4-c45b-4fb2-a9c7-81ee1c55a998)|
 
 # Land Biomes
 ## Desert Biomes
@@ -63,31 +63,31 @@ There are over 80 overworld biomes in the Brevort's Biomes pack. They are sorted
 Lush biomes are categorized by biomes with high humidity values, meaning in vanilla they would often generate lush caves under them.
 | Biome | Description | Image |
 |----------|----------|----------|
-| Autumnal Birch Forest | An autumnal birch forest with yellow leaves, many birch trees including leafless birches, many wildflowers, and like all autumnal biomes, a very blue sky. | |
-| Birch Forest | A forest with slightly yellowish leaves and yellow wildflowers. Due to technical limitations, the "birch" trees here are actually oak trees with birch logs. | |
-| Boreal Forest | A dense taiga with large spruce trees, patches of green grass, and brown mushrooms. | |
-| Dense Forest | A thick, dark forest with an occasional woodland mansion. The water is a dark shade of blue here. |
-| Highlands | A highland swamp. This is the only highland wetland biome, and almost always generates next to a birch forest. | |
-| Pale Orchard | A pale oak forest that generally generates when Dense Forests are placed in high terrain. Woodland mansions occasionally generate here, and breaking leaves has a drastically increased chance to drop apples. The leaves here are a very pale shade of purple. | |
-| Seasonal Forest | Seasonal Forests are grassy forests comprised of birches, oaks, and small jungle trees. Villages can generate here, although the villagers are plains villagers due to a technical limitation. | |
-| Tropical Rainforest | A rare, dense jungle filled with large jungle trees, oaks, and bamboo. | |
-| Wooded Badlands | A badlands which generates identically to Badlands at low altitudes, above a certain height have small dark oak trees and patches of coarse dirt. | |
+| Autumnal Birch Forest | An autumnal birch forest with yellow leaves, many birch trees including leafless birches, many wildflowers, and like all autumnal biomes, a very blue sky. |![2025-03-24_17 43 59](https://github.com/user-attachments/assets/d889dfc6-9e21-48cd-851e-4555fdc62447)|
+| Birch Forest | A forest with slightly yellowish leaves and yellow wildflowers. Due to technical limitations, the "birch" trees here are actually oak trees with birch logs. |![2025-03-24_17 50 57](https://github.com/user-attachments/assets/f37beb62-2b55-485c-ae0e-a12786925304)|
+| Boreal Forest | A dense taiga with large spruce trees, patches of green grass, and brown mushrooms. |![2025-03-24_17 51 58](https://github.com/user-attachments/assets/29138ddb-9dcc-448b-84a0-7fdeca76fc32)|
+| Dense Forest | A thick, dark forest with an occasional woodland mansion. The water is a dark shade of blue here. |![2025-03-24_18 13 27](https://github.com/user-attachments/assets/6821543e-9119-4f50-bb4d-8ee59c2bc058)|
+| Highlands | A highland swamp. This is the only highland wetland biome, and almost always generates next to a birch forest. |![2025-03-24_18 52 00](https://github.com/user-attachments/assets/9fc5bf56-08d8-4bba-8cfe-398e048b2501)|
+| Pale Orchard | A pale oak forest that generally generates when Dense Forests are placed in high terrain. Woodland mansions occasionally generate here, and breaking leaves has a drastically increased chance to drop apples. The leaves here are a very pale shade of purple. |![2025-03-24_19 44 42](https://github.com/user-attachments/assets/69ea34d7-be57-4a21-bd3c-922b1a95e696)|
+| Seasonal Forest | Seasonal Forests are grassy forests comprised of birches, oaks, and small jungle trees. Villages can generate here, although the villagers are plains villagers due to a technical limitation. |![2025-03-24_20 05 37](https://github.com/user-attachments/assets/dc743211-8ae0-4f6d-a598-f2f644467cb7)|
+| Tropical Rainforest | A rare, dense jungle filled with large jungle trees, oaks, and bamboo. |![2025-03-24_20 23 47](https://github.com/user-attachments/assets/14efb599-6b3f-4c86-b7b9-0ce1117a5314)|
+| Wooded Badlands | A badlands which generates identically to Badlands at low altitudes, above a certain height have small dark oak trees and patches of coarse dirt. |![2025-03-24_20 30 05](https://github.com/user-attachments/assets/ddff72c3-5717-4d26-a0b5-9048c848bb03)|
 
 ## Mountain Biomes
 Finding all mountain biomes grants the "Mountain Climber" advancement and rewards the player 130 experience points.
 | Biome | Description | Image |
 |----------|----------|----------|
-| Alpine Meadow | A very flowery highland grassland covered in wildflowers and other flowers. Pillager outposts generate commonly here. Snow falls in at high altitudes. | |
-| Conifer Grove | A predominantly pine forest that generates in high elevation areas as well as on mountainsides. | |
-| Ferrous Peaks | A stony mountain peak which periodically generates strips of iron ore. The biome almost always generates surrounded by Seasonal Forests. | |
-| Foothills | This biome generates at the base of tall mountains as well as in hilly areas near mountains. It is one of the most common biomes to generate.  | |
-| Gravelly Bluffs | A variant of the Jagged Bluffs, the Gravelly Bluffs are a grassy and gravelly cliff biome that generates on coasts, often with large dropoffs into the ocean. | |
-| Icy Peaks | A variant of the Lofty Peaks which generates in frozen climates, covered in snow and ice. | |
-| Jagged Bluffs | A stony, cliff biome, featuring strips of diorite. They generate on coasts, often with large dropoffs into the ocean. | |
-| Lofty Peaks | A mountain peak biome, featuring snowy and stony, often jagged, peaks. | |
-| Mountain Grove | A forest featuring a mix of oaks, spruces, and birches, generating near the base of mountains. | |
-| Snow-Capped Mountains | This biome often generates on the slopes of mountains and sometimes on the peaks, is covered in a thick layer of snow and has patches of powder snow. | |
-| Snowy Volcano | A snow-covered variant of the Volcano, Like the volcano, it features under the snow smooth basalt terrain, strips of andesite, and frequent lava pools. | |
-| Stony Peaks | Very similar to the vanilla Stony Peaks, generates in areas with warm temperatures and low erosion. | |
-| Volcano | A snow-less mountain peak biome which generates in areas of low humidity. They also frequently generate in the middle of oceans. They are comprised mainly of smooth basalt, strips of andesite, and frequent lava pools, including buried lava springs. | |
+| Alpine Meadow | A very flowery highland grassland covered in wildflowers and other flowers. Pillager outposts generate commonly here. Snow falls in at high altitudes. |![2025-03-24_17 32 16](https://github.com/user-attachments/assets/5ea86eb2-8cde-40e1-aa19-b6b45899e665)|
+| Conifer Grove | A predominantly pine forest that generates in high elevation areas as well as on mountainsides. |![2025-03-24_17 59 59](https://github.com/user-attachments/assets/91a7d139-a9ef-4503-b461-16a270306f8a)|
+| Ferrous Peaks | A stony mountain peak which periodically generates strips of iron ore. The biome almost always generates surrounded by Seasonal Forests. |![2025-03-24_18 27 05](https://github.com/user-attachments/assets/d97075e1-3613-4984-b156-b53ced55729e)|
+| Foothills | This biome generates at the base of tall mountains as well as in hilly areas near mountains. It is one of the most common biomes to generate.  |![2025-03-24_18 32 26](https://github.com/user-attachments/assets/7e77283b-200a-4ec3-9005-6c4681cb2c17)|
+| Gravelly Bluffs | A variant of the Jagged Bluffs, the Gravelly Bluffs are a grassy and gravelly cliff biome that generates on coasts, often with large dropoffs into the ocean. |![2025-03-24_18 47 11](https://github.com/user-attachments/assets/aa66a41f-d17c-4083-a31e-045a32c679df)|
+| Icy Peaks | A variant of the Lofty Peaks which generates in frozen climates, covered in snow and ice. |![2025-03-24_19 25 22](https://github.com/user-attachments/assets/1983a1bf-7c7f-4aed-9a3b-3298eeec989b)|
+| Jagged Bluffs | A stony, cliff biome, featuring strips of diorite. They generate on coasts, often with large dropoffs into the ocean. |![2025-03-24_19 26 58](https://github.com/user-attachments/assets/ef1bcea3-44eb-49d7-8b8d-678c1579220d)|
+| Lofty Peaks | A mountain peak biome, featuring snowy and stony, often jagged, peaks. |![2025-03-24_19 32 24](https://github.com/user-attachments/assets/d2c557a7-3f3c-497f-a6b5-954aabe7dd81)|
+| Mountain Grove | A forest featuring a mix of oaks, spruces, and birches, generating near the base of mountains. |![2025-03-24_19 36 36](https://github.com/user-attachments/assets/9244a3d7-a0f9-4f46-8bf9-0b3773a8cbcf)|
+| Snow-Capped Mountains | This biome often generates on the slopes of mountains and sometimes on the peaks, is covered in a thick layer of snow and has patches of powder snow. |![2025-03-24_20 09 29](https://github.com/user-attachments/assets/cc89f5b1-1702-4504-aab2-fd1418ed9da3)|
+| Snowy Volcano | A snow-covered variant of the Volcano, Like the volcano, it features under the snow smooth basalt terrain, strips of andesite, and frequent lava pools. |![2025-03-24_20 11 01](https://github.com/user-attachments/assets/a39b3b0b-c264-4692-a1d1-3e18d1c5ec49)|
+| Stony Peaks | Very similar to the vanilla Stony Peaks, generates in areas with warm temperatures and low erosion. |![2025-03-24_20 17 11](https://github.com/user-attachments/assets/4287ee96-4b7c-4bf3-a406-a8e556a57652)|
+| Volcano | A snow-less mountain peak biome which generates in areas of low humidity. They also frequently generate in the middle of oceans. They are comprised mainly of smooth basalt, strips of andesite, and frequent lava pools, including buried lava springs. |![2025-03-24_20 25 07](https://github.com/user-attachments/assets/6692ac37-1b01-4b15-9b63-373966a746b2)|
 
