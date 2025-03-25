@@ -17,5 +17,7 @@
 # Description
 Alpha Fields are a rare biome. They are found atop plateaus and are found in cool and cold climates. They generate in areas of low weirdness.
 
+Trial Chambers cannot originate in Alpha Fields, however, they may start in another biome and intersect Alpha Fields.
+
 # Trivia
 Alpha Fields were originally called Alpha Forests. The name was briefly changed to Legacy Field then changed to Alpha Fields.
