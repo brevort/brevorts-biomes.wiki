@@ -11,7 +11,7 @@
 | Classification | Grassland |
 | Rarity | Rare |
 | Explorer Map | Dungeon chests in non-frozen biomes (2%) (Rare) |
-| Blocks | Grass Block, Dirt, Oak Log, Oak Leaves, Dandelion, Poppy |
+| Blocks | Grass Block, Oak Log, Oak Leaves |
 | Structures | Stronghold |
 
 # Trivia
