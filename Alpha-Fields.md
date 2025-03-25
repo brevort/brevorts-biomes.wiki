@@ -1,0 +1,18 @@
+**Alpha Fields** are a rare biome with lime grass and foliage, inspired by the terrain of Alpha Minecraft. Mineshafts cannot intersect this biome, copper ore, andesite, diorite, granite, and tuff do not generate here, and dungeons generate more frequently.
+![2025-03-24_17 29 53](https://github.com/user-attachments/assets/777689e3-8f54-4981-983d-c7b051197ec1)
+
+| Alpha Fields ||
+|----------|----------|
+| Temperature | 0.55 |
+| Downfall | 0.75 |
+| Grass color | #99FF69 |
+| Foliage color | #80FF44 |
+| Precipitation | Rain |
+| Classification | Grassland |
+| Rarity | Rare |
+| Explorer Map | Dungeon chests in non-frozen biomes (2%) (Rare) |
+| Blocks | Grass Block, Dirt, Oak Log, Oak Leaves, Dandelion, Poppy |
+| Structures | Stronghold |
+
+# Trivia
+Alpha Fields were originally called Alpha Forests. The name was briefly changed to Legacy Field then changed to Alpha Fields.
