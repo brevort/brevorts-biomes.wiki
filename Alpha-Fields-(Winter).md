@@ -12,7 +12,7 @@
 | Rarity | Very Rare |
 | Explorer Map | Dungeon chests in frozen biomes (2%) (Rare) |
 | Blocks | Snow, Grass Block, Ice, Oak Log, Oak Leaves |
-| Structures | Stronghold |
+| Structures | |
 
 # Description
 Alpha Fields (Winter) are a very rare biome. They are found atop plateaus in frozen areas with negative weirdness.
