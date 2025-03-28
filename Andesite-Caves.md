@@ -6,7 +6,7 @@
 | Downfall | 0.5 |
 | Grass color | ??? |
 | Foliage color | ??? |
-| Precipitation | Rain |
+| Precipitation | None |
 | Classification | Cave |
 | Rarity | Very Uncommon??? |
 | Explorer Map | Mineshaft Chests (3.125%) (Common) |
