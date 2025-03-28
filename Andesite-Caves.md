@@ -1,6 +1,6 @@
 **Andesite Caves** is a cave biome found in low erosion areas. They feature large blobs of andesite which cover most of the stone. Granite, diorite, and tuff blobs do not generate here.
 
-| Alpine Meadows ||
+| Andesite Caves ||
 |----------|----------|
 | Temperature | 0.65 |
 | Downfall | 0.5 |
