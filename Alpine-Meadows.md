@@ -12,7 +12,7 @@
 | Rarity | Common |
 | Explorer Map | Plains Village Cartographer Chests (16%) (Uncommon) |
 | Blocks | Grass Block, Various Flowers, Wildflowers, Spruce Log, Spruce Leaves |
-| Structures | Mineshaft, Pillager Outpost, Ruined Portal |
+| Structures | Pillager Outpost |
 
 # Description
 Alpine Meadows are common.
