@@ -112,20 +112,20 @@ Finding all mountain biomes grants the "Mountain Climber" advancement and reward
 Finding all shattered biomes grants the "Breezy" advancement and rewards the player 80 experience points. Shattered biomes generate in high erosion, and often positive weirdness, and often have very chaotic terrain.
 | Biome | Description | Image |
 |----------|----------|----------|
-| Cloud Forest | A dense jungle, with tall dark oak trees, tall jungle trees. | |
-| Flower Field | A sparse forest with jagged terrain, covered in flowers. | |
-| Frosted Dense Forest | An extremely rare variant of the Dense Forest biome, featuring leafless trees and orange leaves. | |
-| Frosted Forest | A colder version of the Autumnal Forest, featuring leafless oak trees. Snow falls in higher elevation areas. | |
-| Nuclear Wasteland | A very rare variant of the Windswept Savanna, featuring bright green water. Cave spiders can spawn in dark areas. | |
-| Rolling Hills | A hill biome. Occasional spruce trees and taiga villages generate here. | |
-| Windswept Birch Forest | A shattered version of the Birch Forest, featuring very tall birch trees with oak leaves and more wildflowers. The grass is slightly greener than normal Birch Forests. | |
-| Windswept Savanna | A shattered version of the savanna, featuring coarse dirt, grass, and stone. The grass is a lush green color, instead of the usual savanna color. | |
+| Cloud Forest | A dense jungle, with tall dark oak trees, tall jungle trees. |![2025-03-24_17 53 16](https://github.com/user-attachments/assets/f2794f03-cd65-4ae7-86f1-045ea56bae55)|
+| Flower Field | A sparse forest with jagged terrain, covered in flowers. |![2025-03-24_18 29 00](https://github.com/user-attachments/assets/c172279e-6ae1-4b12-8e71-335c8f5bcf76)|
+| Frosted Dense Forest | An extremely rare variant of the Dense Forest biome, featuring leafless trees and orange leaves. |![2025-03-24_18 35 05](https://github.com/user-attachments/assets/a194da93-011d-4411-8ec1-4b6e7f91594b)|
+| Frosted Forest | A colder version of the Autumnal Forest, featuring leafless oak trees. Snow falls in higher elevation areas. |![2025-03-24_18 37 06](https://github.com/user-attachments/assets/d806f429-8479-42a6-9fa2-743f78ee306e)|
+| Nuclear Wasteland | A very rare variant of the Windswept Savanna, featuring bright green water. Cave spiders can spawn in dark areas. |![2025-03-24_19 39 16](https://github.com/user-attachments/assets/1707a4ae-4f1d-4cd9-8113-a0f52210bcaa)|
+| Rolling Hills | A hill biome. Occasional spruce trees and taiga villages generate here. |![2025-03-24_20 02 39](https://github.com/user-attachments/assets/fcd4b8f1-6c13-4750-9f34-c24a47cd9377)|
+| Windswept Birch Forest | A shattered version of the Birch Forest, featuring very tall birch trees with oak leaves and more wildflowers. The grass is slightly greener than normal Birch Forests. |![2025-03-24_20 26 31](https://github.com/user-attachments/assets/fc0c2b85-05ac-4e18-a87c-cbbd704738d4)|
+| Windswept Savanna | A shattered version of the savanna, featuring coarse dirt, grass, and stone. The grass is a lush green color, instead of the usual savanna color. |![2025-03-24_20 28 26](https://github.com/user-attachments/assets/6642155d-f733-4164-b2f6-8fbaf7866be2)|
 
 ## Wetland Biomes
 Finding all wetland biomes grants the "Swamp Creature" advancement and rewards the player 40 experience points.
 | Biome | Description | Image |
 |----------|----------|----------|
-| Marsh | A flat, sometimes flooded biome with patches of moss and mud close to sea level. Pine trees generate periodically, and spruce villages can be found here. | |
-| Peat Swamp | A rare, mud-covered variant of the Swamp, with Mangrove trees and very frequent firefly bushes. | |
-| Swamp | A lush rework of the vanilla Swamp. Plains villages can generate here. | |
-| Tidal Flats | A high-humidity mud-covered coastal biome. The water is a murky brown. | |
+| Marsh | A flat, sometimes flooded biome with patches of moss and mud close to sea level. Pine trees generate periodically, and spruce villages can be found here. |![2025-03-24_19 35 31](https://github.com/user-attachments/assets/27a7e02c-b0ec-4dc2-886b-4819cf4ee987)|
+| Peat Swamp | A rare, mud-covered variant of the Swamp, with Mangrove trees and very frequent firefly bushes. |![2025-03-24_19 48 22](https://github.com/user-attachments/assets/799ae284-2f92-4347-8571-ecc8c6affdae)|
+| Swamp | A lush rework of the vanilla Swamp. Plains villages can generate here. |![2025-03-24_20 18 33](https://github.com/user-attachments/assets/e6a3097b-1200-4241-9574-eb52d415ee59)|
+| Tidal Flats | A high-humidity mud-covered coastal biome. The water is a murky brown. |![2025-03-24_20 22 34](https://github.com/user-attachments/assets/a0122d45-cae9-4470-a639-53cdc1f737cc)|
