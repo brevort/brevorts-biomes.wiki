@@ -1,15 +1,15 @@
 **Badlands** are an uncommon biome similar to vanilla Badlands.
 
-| Autumnal Forest ||
+| Badlands ||
 |----------|----------|
-| Temperature | 0.4 |
+| Temperature | 2.0 |
 | Downfall | 0.0 |
-| Grass color | ??? |
-| Foliage color | #F36903 |
+| Grass color | #90814D |
+| Foliage color | #9E814D |
 | Precipitation | Rain |
-| Classification | Autumnal Forest |
+| Classification | Desert |
 | Rarity | Uncommon |
-| Explorer Map | Taiga Village Cartographer Chests (15%) (Rare) |
+| Explorer Map | Desert Village Cartographer Chests (50%) (Uncommon) |
 | Blocks | Red Sand, Red Sandstone, Terracotta, Stained Terracotta, Cactus, Cactus Flower, Dead Bush, Gold Ore, Deepslate Gold Ore |
 | Structures | Badlands Mineshaft |
 
