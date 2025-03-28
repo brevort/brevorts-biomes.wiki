@@ -11,7 +11,7 @@
 | Rarity | Very Uncommon??? |
 | Explorer Map | Mineshaft Chests (3.125%) (Common) |
 | Blocks | Andesite |
-| Structures | Pillager Outpost |
+| Structures | |
 
 # Description
 Andesite caves are frequently found under tall mountains. They are the least common of the stone caves and do not necessarily generate near the others.
