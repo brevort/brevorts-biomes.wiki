@@ -5,7 +5,7 @@
 |----------|----------|
 | Temperature | 0.55 |
 | Downfall | 0.75 |
-| Grass color | #99FF69 |
+| Grass color | #99FF69 <span style="display: inline-block; width: 15px; height: 15px; background-color: #99FF69; border-radius: 3px; vertical-align: middle; margin-left: 5px;"></span> |
 | Foliage color | #80FF44 |
 | Precipitation | Rain |
 | Classification | Grassland |
