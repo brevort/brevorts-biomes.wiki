@@ -1,4 +1,4 @@
-**Cloud Forest** is an extremely rare biome lush highland biome.
+**Cloud Forest** is an extremely rare lush highland biome.
 
 | Cloud Forest ||
 |----------|----------|
