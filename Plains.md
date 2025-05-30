@@ -1,4 +1,4 @@
-**Plains** is a common grassland biome.
+**Plains** are a common grassland biome.
 
 | Plains ||
 |----------|----------|
