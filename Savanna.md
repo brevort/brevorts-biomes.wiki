@@ -14,7 +14,7 @@
 | Structures | Savanna Village, Pillager Outpost |
 
 # Description
-Savanna biomes are very common. They generate in lukewarm temperatures and arid to semiarid humidity.
+Savanna biomes are common. They generate in lukewarm temperatures and arid to semiarid humidity.
 
 
 # Trivia
