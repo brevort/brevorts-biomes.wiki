@@ -15,3 +15,7 @@
 
 # Description
 Savanna biomes are very common. They generate in lukewarm temperatures and arid to semiarid humidity.
+
+
+# Trivia
+For a time, Savannas had a downfall value of 0.2, making them have a grass color slightly greener than deserts. This was changed to 0.1, then to 0.0 making their grass and foliage identical to Deserts.
