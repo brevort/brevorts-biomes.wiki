@@ -12,13 +12,7 @@ This page refers to the biome which resembles vanilla Sparse Jungles. For the bi
 | Classification | Lush |
 | Rarity | Very Common |
 | Explorer Map | Savanna Cartographer Chest (23.08%) (Uncommon) |
-| Blocks | Oak Log
-Oak Leaves
-Birch Log
-Birch Leaves
-Jungle Log
-Jungle Leaves
-Cocoa |
+| Blocks | Oak Log, Oak Leaves, Birch Log, Birch Leaves, Jungle Log, Jungle Leaves, Cocoa |
 | Structures | Trail Ruins |
 
 # Description
