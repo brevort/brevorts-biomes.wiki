@@ -1,4 +1,4 @@
-**Savanna** is a very common grassland biome.
+**Savanna** is a common grassland biome.
 
 | Savanna ||
 |----------|----------|
@@ -8,7 +8,7 @@
 | Foliage color | `#AEA42A` |
 | Precipitation | None |
 | Classification | Grassland |
-| Rarity | Very Common |
+| Rarity | Common |
 | Explorer Map | Desert Village House Chest (16.67%) (Common) |
 | Blocks | Oak Log, Oak Leaves, Acacia Log, Acacia Leaves |
 | Structures | Savanna Village, Pillager Outpost |
