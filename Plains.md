@@ -1,4 +1,4 @@
-**Plains** is a very common grassland biome.
+**Plains** is a common grassland biome.
 
 | Plains ||
 |----------|----------|
@@ -8,7 +8,7 @@
 | Foliage color | ??? |
 | Precipitation | Rain |
 | Classification | Grassland |
-| Rarity | Very Common |
+| Rarity | Common |
 | Explorer Map | Snowy Village House Chest (11.11%) (Common) |
 | Blocks | Oak Log, Oak Leaves, Cornflower, Oxeye Daisy, Azure Bluet, Sunflower |
 | Structures | Plains Village, Pillager Outpost |
