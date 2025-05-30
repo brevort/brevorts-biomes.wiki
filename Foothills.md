@@ -1,4 +1,4 @@
-The **Foothills** are a very common alpine biome.
+The **Foothills** are a common alpine biome.
 
 | Foothills ||
 |----------|----------|
@@ -8,7 +8,7 @@ The **Foothills** are a very common alpine biome.
 | Foliage color | ??? |
 | Precipitation | Rain |
 | Classification | Alpine |
-| Rarity | Very Common |
+| Rarity | Common |
 | Explorer Map | Plains Village House Chest (15%) (Common) |
 | Blocks | Emerald Ore, Infested Stone, Spruce Log, Spruce Leaves, Oak Log, Oak Leaves |
 | Structures | Taiga Village, Pillager Outpost, Trail Ruins |
