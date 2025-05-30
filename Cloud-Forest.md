@@ -1,4 +1,4 @@
-**Cloud Forest** is an extremely rare lush highland biome.
+**Cloud Forest** is a very rare lush highland biome.
 
 | Cloud Forest ||
 |----------|----------|
@@ -8,7 +8,7 @@
 | Foliage color | ??? |
 | Precipitation | Rain |
 | Classification | Shattered |
-| Rarity | Extremely Rare |
+| Rarity | Very Rare |
 | Explorer Map | Pillager Outpost Chests (4%) (Epic) |
 | Blocks | Emerald Ore, Infested Stone |
 | Structures | Jungle Pyramid, Woodland Mansion, Trail Ruins |
