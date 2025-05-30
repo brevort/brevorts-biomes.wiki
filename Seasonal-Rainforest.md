@@ -13,7 +13,7 @@ This page refers to the biome which resembles vanilla Sparse Jungles. For the bi
 | Rarity | Very Common |
 | Explorer Map | Savanna Cartographer Chest (23.08%) (Uncommon) |
 | Blocks | Oak Log, Oak Leaves, Birch Log, Birch Leaves, Jungle Log, Jungle Leaves, Cocoa |
-| Structures | |
+| Structures | Trail Ruins |
 
 # Description
 The Seasonal Rainforest (also known as Seasonal Forest) is the second most common inland biome, topped by the Temperate Forest.
