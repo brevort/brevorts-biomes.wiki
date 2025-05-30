@@ -1,4 +1,4 @@
-**Dry Forest** is a very common forest biome.
+**Dry Forest** is a common forest biome.
 
 | Dry Forest ||
 |----------|----------|
@@ -8,7 +8,7 @@
 | Foliage color | ??? |
 | Precipitation | None |
 | Classification | Forest |
-| Rarity | Very Common |
+| Rarity | Common |
 | Explorer Map | Plains Village Cartographer Chest (4%) (Rare) |
 | Blocks | Oak Log, Oak Leaves, Birch Log, Birch Leaves, Jungle Log, Jungle Leaves, Acacia Log, Acacia Leaves, Cocoa, Dead Bush |
 | Structures | Savanna Village, Pillager Outpost |
