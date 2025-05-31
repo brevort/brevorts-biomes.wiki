@@ -17,4 +17,4 @@ This page refers to the common coastal hill biome. For the similar biome with ca
 
 
 # Description
-Dunes are a common biome, and the only biome where Buried Treasure can generate, generating in 1% of chunks. They generate in moderately low erosion, coastal to Near inland continentalness, and positive weirdness.
+Dunes are a common biome, and the only biome where Buried Treasure can generate, generating in 1% of chunks. They generate in moderately low erosion, coastal to Near inland continentalness, and positive weirdness. Despite being a variant of Rolling Hills, Dunes are not classified as a hill biome and are instead classified as marine.
