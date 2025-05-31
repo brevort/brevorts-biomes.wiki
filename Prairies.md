@@ -1,6 +1,7 @@
 **Prairies** are an uncommon flowery grassland biome.
+![2025-03-24_19 57 48](https://github.com/user-attachments/assets/d6b83257-e3fc-4fb4-ae1e-eaa0e8069d3b)
 
-| Prairies ||
+| Prairies | |
 |----------|----------|
 | Temperature | 0.6 |
 | Downfall | 0.8 |
