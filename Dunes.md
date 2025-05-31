@@ -1,4 +1,4 @@
-This page refers to the common coastal hill biome. For the similar biome with cacti and without rainfall, see Desert.
+This page refers to the common coastal hill biome. For the similar biome with cacti and without rainfall, see [Desert](https://github.com/brevort/brevorts-biomes/wiki/Desert).
 
 **Dunes** are a coastal, sand-covered variant of the [Rolling Hills](https://github.com/brevort/brevorts-biomes/wiki/Rolling-Hills) biome.
 
