@@ -2,7 +2,7 @@ This page refers to the common coastal hill biome. For the similar biome with ca
 
 **Dunes** are a coastal, sand-covered variant of the [Rolling Hills](https://github.com/brevort/brevorts-biomes/wiki/Rolling-Hills) biome.
 
-| Rolling Hills ||
+| Dunes ||
 |----------|----------|
 | Temperature | 0.6 |
 | Downfall | 0.4 |
