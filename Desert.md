@@ -2,7 +2,7 @@ This page refers to the warm biome. For the common coastal biome without cacti, 
 
 The **Desert** is an uncommon hot, sandy biome.
 
-| Rolling Hills ||
+| Desert ||
 |----------|----------|
 | Temperature | 2.0 |
 | Downfall | 0.0 |
