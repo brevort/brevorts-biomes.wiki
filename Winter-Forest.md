@@ -15,4 +15,4 @@ The **Winter Forest** is an uncommon frozen biome.
 
 
 # Description
-Winter Forests are spruce and leafless oak forests, with a purple hue to the sky. They generate in moderate to humid humidity values and frozen temperatures.
+Winter Forests are spruce and leafless oak forests, with a purple hue to the sky. They are the most common frozen biome, and they generate in moderate to humid humidity values and frozen temperatures.
