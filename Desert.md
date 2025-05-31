@@ -11,7 +11,7 @@ The **Desert** is an uncommon hot, sandy biome.
 | Precipitation | None |
 | Classification | Desert |
 | Rarity | Uncommon |
-| Explorer Map | Savanna Village House Chest (16.67%) (Epic) |
+| Explorer Map | Savanna Village Cartographer Chest (7.69%) (Epic) |
 | Blocks | Sand, Sandstone, Dry Grass, Tall Dry Grass, Cactus, Cactus Flower, Dead Bush |
 | Structures | Desert Village, Desert Pyramid, Pillager Outpost |
 
